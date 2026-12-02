@@ -3,80 +3,438 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#173b5f" />
-    <meta name="description" content="Kerem Tekstil — şort, pantolon ve farklı tekstil ürünlerinde toptan üretim." />
+    <meta name="theme-color" content="#101820" />
+    <meta
+      name="description"
+      content="Kerem Tekstil — şort, pantolon ve farklı tekstil ürünlerinde özenli üretim, güçlü kapasite ve toptan çözümler."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:title" content="Kerem Tekstil | Toptan Tekstil Üretimi" />
+    <meta
+      property="og:description"
+      content="Şort, pantolon ve farklı tekstil ürünlerinde özenli üretim, güçlü kapasite ve toptan çözümler."
+    />
     <title>Kerem Tekstil | Toptan Tekstil Üretimi</title>
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
+    <noscript>
+      <style>
+        .reveal {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style>
+    </noscript>
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#main">İçeriğe geç</a>
+
     <header class="site-header" id="top">
-      <a class="brand" href="#top" aria-label="Kerem Tekstil ana sayfa">
-        <span class="brand-mark">KT</span>
-        <span><strong>KEREM</strong><small>TEKSTİL</small></span>
-      </a>
-      <nav class="nav" aria-label="Ana navigasyon">
-        <a href="#kurumsal">Kurumsal</a>
-        <a href="#uretim">Üretim</a>
-        <a href="#galeri">Galeri</a>
-        <a href="#iletisim">İletişim</a>
-      </nav>
-      <a class="header-cta" href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20%C3%BCr%C3%BCnleri%20ve%20toptan%20%C3%BCretim%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noreferrer">Teklif Al <span>↗</span></a>
+      <div class="container header-inner">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">KT</span>
+          <span class="brand-word"><strong>Kerem</strong><span>Tekstil</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Ana navigasyon">
+          <a href="#kurumsal">Kurumsal</a>
+          <a href="#uretim">Üretim</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="btn btn--dark header-cta"
+            href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20%C3%BCr%C3%BCnleri%20ve%20toptan%20%C3%BCretim%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Teklif Al
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+          </a>
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            aria-label="Menüyü aç"
+          >
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu" hidden>
+        <nav aria-label="Mobil navigasyon">
+          <a href="#kurumsal">Kurumsal</a>
+          <a href="#uretim">Üretim</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+        <div class="mobile-menu-foot">
+          <a href="tel:+905072350446">+90 507 235 04 46</a>
+          <a
+            class="btn btn--dark"
+            href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20%C3%BCr%C3%BCnleri%20ve%20toptan%20%C3%BCretim%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            WhatsApp’tan Yazın
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+          </a>
+        </div>
+      </div>
     </header>
 
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> Güvenilir üretim, güçlü iş ortaklığı</p>
-          <h1>Tekstilde kaliteyi<br /><em>birlikte büyütüyoruz.</em></h1>
-          <p class="hero-text">Kerem Tekstil; şort, pantolon ve farklı tekstil ürünlerinde yüksek kapasite, özenli üretim ve toptan çözümler sunar.</p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#iletisim">İletişime Geç <span>↗</span></a>
-            <a class="text-link" href="#uretim">Bizi Tanıyın <span>↓</span></a>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal"><span class="eyebrow-dot"></span> Güvenilir üretim, güçlü iş ortaklığı</p>
+            <h1 id="hero-title" class="reveal" style="--d: 0.06s">
+              Tekstilde kaliteyi<br /><em>birlikte büyütüyoruz.</em>
+            </h1>
+            <p class="lede reveal" style="--d: 0.12s">
+              Kerem Tekstil; şort, pantolon ve farklı tekstil ürünlerinde yüksek kapasite, özenli üretim ve toptan
+              çözümler sunar.
+            </p>
+            <div class="hero-actions reveal" style="--d: 0.18s">
+              <a class="btn btn--dark" href="#iletisim">
+                İletişime Geç
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a class="link-arrow" href="#uretim">Bizi Tanıyın <span aria-hidden="true">↘</span></a>
+            </div>
           </div>
-          <div class="hero-note"><span class="note-line"></span><span>Üretimden sevkiyata<br />tek merkezden yönetim</span></div>
-        </div>
-        <div class="hero-visual">
-          <img src="assets/fabrika-cephe-2.jpg" alt="Kerem Tekstil fabrika girişi" />
-          <div class="visual-label"><strong>01</strong><span>Kerem Tekstil<br />üretim tesisi</span></div>
-          <div class="scroll-cue">Aşağı kaydır <span>↓</span></div>
-        </div>
-      </section>
 
-      <section class="intro section" id="kurumsal">
-        <div class="section-tag">01 / KURUMSAL</div>
-        <div class="intro-content">
-          <h2>İşiniz için üretiyor,<br /><em>güveninizle büyüyoruz.</em></h2>
-          <div><p>Kerem Tekstil olarak modern üretim tesisimizde, iş ortaklarımızın ihtiyaçlarına uygun tekstil ürünleri hazırlıyoruz. Kaliteli kumaş, titiz işçilik ve zamanında teslimat anlayışımızla uzun soluklu iş birlikleri kuruyoruz.</p><a class="arrow-link" href="#iletisim">İş ortağınız olalım <span>↗</span></a></div>
+          <figure class="hero-media reveal" style="--d: 0.1s">
+            <img
+              src="assets/fabrika-cephe-2.jpg"
+              alt="Kerem Tekstil üretim tesisinin dış cephesi"
+              width="768"
+              height="844"
+              fetchpriority="high"
+            />
+            <figcaption class="media-badge">
+              <span>01</span>
+              <p>Kerem Tekstil<br />üretim tesisi</p>
+            </figcaption>
+          </figure>
         </div>
-        <div class="stats"><div><strong>01</strong><span>Güvenilir iş<br />ortaklığı</span></div><div><strong>02</strong><span>Özenli üretim<br />süreci</span></div><div><strong>03</strong><span>Toptan<br />çözümler</span></div></div>
-      </section>
 
-      <section class="production section" id="uretim">
-        <div class="section-heading"><div><div class="section-tag">02 / ÜRETİM</div><h2>Üretim gücümüz,<br /><em>kalitemizin temeli.</em></h2></div><p>İhtiyacınızı doğru anlayan, kalite standartlarını her aşamada koruyan üretim yaklaşımımızla markalara değer katıyoruz.</p></div>
-        <div class="process-grid"><article><span>01</span><h3>Planlı üretim</h3><p>Her sipariş için düzenli ve kontrollü bir üretim akışı.</p></article><article><span>02</span><h3>Kalite odaklılık</h3><p>Malzeme seçiminden son kontrole kadar titiz takip.</p></article><article><span>03</span><h3>Zamanında teslimat</h3><p>Güçlü operasyon ve sevkiyat altyapısıyla güvenli süreç.</p></article></div>
-      </section>
-
-      <section class="gallery section" id="galeri">
-        <div class="gallery-top"><div><div class="section-tag">03 / TESİSİMİZDEN</div><h2>Üretim alanımızı<br /><em>yakından keşfedin.</em></h2></div><div class="gallery-controls"><button class="gallery-button" id="prev" aria-label="Önceki fotoğraf">←</button><button class="gallery-button" id="next" aria-label="Sonraki fotoğraf">→</button></div></div>
-        <div class="gallery-track" id="galleryTrack">
-          <figure><img src="assets/fabrika-depo-1.jpg" alt="Kerem Tekstil üretim ve depo alanı" /><figcaption><b>01</b> Geniş ve düzenli depo alanı</figcaption></figure>
-          <figure><img src="assets/fabrika-dis-1.jpg" alt="Kerem Tekstil fabrika binası" /><figcaption><b>02</b> Üretim tesisimiz</figcaption></figure>
-          <figure><img src="assets/fabrika-depo-2.jpg" alt="Tekstil ürünleri depo alanı" /><figcaption><b>03</b> Sevkiyata hazır kapasite</figcaption></figure>
-          <figure><img src="assets/fabrika-giris.jpg" alt="Kerem Tekstil giriş alanı" /><figcaption><b>04</b> Kerem Tekstil</figcaption></figure>
-          <figure><img src="assets/fabrika-dis-2.jpg" alt="Kerem Tekstil dış görünüşü" /><figcaption><b>05</b> Güçlü altyapı</figcaption></figure>
+        <div class="container">
+          <div class="hero-facts reveal" style="--d: 0.24s">
+            <div><span>01</span><p>Toptan üretim<br /><small>İhtiyaca uygun kapasite</small></p></div>
+            <div><span>02</span><p>Özenli işçilik<br /><small>Her aşamada kalite kontrol</small></p></div>
+            <div><span>03</span><p>Zamanında teslimat<br /><small>Güçlü sevkiyat altyapısı</small></p></div>
+          </div>
         </div>
       </section>
 
-      <section class="contact section" id="iletisim">
-        <div class="contact-card"><div><div class="section-tag light">04 / İLETİŞİM</div><h2>Yeni bir iş<br /><em>birlikteliğine hazırız.</em></h2><p>Ürünlerimiz ve toptan üretim seçeneklerimiz hakkında bilgi almak için bize ulaşın.</p></div><a class="button button-light" href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20%C3%BCr%C3%BCnleri%20ve%20toptan%20%C3%BCretim%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noreferrer">WhatsApp’tan Yazın <span>↗</span></a></div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span>Şort</span><i></i><span>Pantolon</span><i></i><span>Toptan Üretim</span><i></i>
+            <span>Kalite Kontrol</span><i></i><span>Zamanında Teslimat</span><i></i><span>Güvenilir İş Ortaklığı</span><i></i>
+          </div>
+          <div class="marquee-group">
+            <span>Şort</span><i></i><span>Pantolon</span><i></i><span>Toptan Üretim</span><i></i>
+            <span>Kalite Kontrol</span><i></i><span>Zamanında Teslimat</span><i></i><span>Güvenilir İş Ortaklığı</span><i></i>
+          </div>
+        </div>
+      </div>
+
+      <section class="section section--paper" id="kurumsal">
+        <div class="container">
+          <p class="label reveal"><span>01</span> Kurumsal</p>
+          <div class="section-head">
+            <h2 class="reveal">İşiniz için üretiyor,<br /><em>güveninizle büyüyoruz.</em></h2>
+            <div class="section-body reveal" style="--d: 0.08s">
+              <p>
+                Kerem Tekstil olarak modern üretim tesisimizde, iş ortaklarımızın ihtiyaçlarına uygun tekstil ürünleri
+                hazırlıyoruz. Kaliteli kumaş, titiz işçilik ve zamanında teslimat anlayışımızla uzun soluklu iş
+                birlikleri kuruyoruz.
+              </p>
+              <a class="link-arrow" href="#iletisim">İş ortağınız olalım <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="stats">
+            <div class="reveal">
+              <span>01</span>
+              <p><strong>Güvenilir iş ortaklığı</strong>Şeffaf ve sürdürülebilir iş birlikleri.</p>
+            </div>
+            <div class="reveal" style="--d: 0.06s">
+              <span>02</span>
+              <p><strong>Özenli üretim süreci</strong>Malzeme seçiminden son kontrole kadar titiz takip.</p>
+            </div>
+            <div class="reveal" style="--d: 0.12s">
+              <span>03</span>
+              <p><strong>Toptan çözümler</strong>İhtiyaca uygun hacim ve planlamayla üretim.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="uretim">
+        <div class="container">
+          <div class="split-head">
+            <div>
+              <p class="label reveal"><span>02</span> Üretim</p>
+              <h2 class="reveal">Üretim gücümüz,<br /><em>kalitemizin temeli.</em></h2>
+            </div>
+            <p class="split-lede reveal" style="--d: 0.08s">
+              İhtiyacınızı doğru anlayan, kalite standartlarını her aşamada koruyan üretim yaklaşımımızla markalara
+              değer katıyoruz.
+            </p>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-card reveal">
+              <span class="process-no">01</span>
+              <h3>Planlı üretim</h3>
+              <p>Her sipariş için düzenli, kontrollü ve izlenebilir bir üretim akışı.</p>
+              <svg class="process-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V9m7 10V5m7 14v-7" /></svg>
+            </article>
+            <article class="process-card reveal" style="--d: 0.06s">
+              <span class="process-no">02</span>
+              <h3>Kalite odaklılık</h3>
+              <p>Kumaş seçiminden son kontrole kadar her aşamada titiz takip.</p>
+              <svg class="process-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m5 13 4 4L19 7" />
+              </svg>
+            </article>
+            <article class="process-card reveal" style="--d: 0.12s">
+              <span class="process-no">03</span>
+              <h3>Zamanında teslimat</h3>
+              <p>Güçlü operasyon ve sevkiyat altyapısıyla güvenli teslimat.</p>
+              <svg class="process-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" /><circle cx="7" cy="18" r="1.6" /><circle cx="17" cy="18" r="1.6" />
+              </svg>
+            </article>
+          </div>
+
+          <div class="product-band reveal">
+            <p>Ürün gruplarımız</p>
+            <ul>
+              <li>Şort</li>
+              <li>Pantolon</li>
+              <li>Farklı tekstil ürünleri</li>
+              <li>Toptan üretim</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--paper gallery" id="galeri">
+        <div class="container gallery-head">
+          <div>
+            <p class="label reveal"><span>03</span> Tesisimizden</p>
+            <h2 class="reveal">Üretim alanımızı<br /><em>yakından keşfedin.</em></h2>
+          </div>
+          <div class="gallery-nav reveal" style="--d: 0.08s">
+            <button class="gallery-button" id="prev" type="button" aria-label="Önceki fotoğraf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+            </button>
+            <button class="gallery-button" id="next" type="button" aria-label="Sonraki fotoğraf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="gallery-track" id="galleryTrack" tabindex="0" aria-label="Tesis fotoğrafları">
+          <figure class="gallery-item">
+            <button
+              class="gallery-open"
+              type="button"
+              data-caption="Geniş ve düzenli depo alanı"
+              aria-label="Fotoğrafı büyüt: Geniş ve düzenli depo alanı"
+            >
+              <span class="gallery-img"><img src="assets/fabrika-depo-1.jpg" alt="Geniş ve düzenli depo alanı" loading="lazy" decoding="async" width="768" height="844" /></span>
+            </button>
+            <figcaption><span>01</span> Geniş ve düzenli depo alanı</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              class="gallery-open"
+              type="button"
+              data-caption="Üretim tesisimiz"
+              aria-label="Fotoğrafı büyüt: Üretim tesisimiz"
+            >
+              <span class="gallery-img"><img src="assets/fabrika-dis-1.jpg" alt="Kerem Tekstil üretim tesisinin girişi" loading="lazy" decoding="async" width="768" height="844" /></span>
+            </button>
+            <figcaption><span>02</span> Üretim tesisimiz</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              class="gallery-open"
+              type="button"
+              data-caption="Sevkiyata hazır kapasite"
+              aria-label="Fotoğrafı büyüt: Sevkiyata hazır kapasite"
+            >
+              <span class="gallery-img"><img src="assets/fabrika-depo-2.jpg" alt="Sevkiyata hazır ürünlerin bulunduğu depo" loading="lazy" decoding="async" width="768" height="844" /></span>
+            </button>
+            <figcaption><span>03</span> Sevkiyata hazır kapasite</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              class="gallery-open"
+              type="button"
+              data-caption="Kerem Tekstil giriş alanı"
+              aria-label="Fotoğrafı büyüt: Kerem Tekstil giriş alanı"
+            >
+              <span class="gallery-img"><img src="assets/fabrika-giris.jpg" alt="Kerem Tekstil bina girişi" loading="lazy" decoding="async" width="768" height="844" /></span>
+            </button>
+            <figcaption><span>04</span> Kerem Tekstil giriş alanı</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              class="gallery-open"
+              type="button"
+              data-caption="Güçlü üretim altyapısı"
+              aria-label="Fotoğrafı büyüt: Güçlü üretim altyapısı"
+            >
+              <span class="gallery-img"><img src="assets/fabrika-dis-2.jpg" alt="Kerem Tekstil fabrika binaları" loading="lazy" decoding="async" width="768" height="844" /></span>
+            </button>
+            <figcaption><span>05</span> Güçlü üretim altyapısı</figcaption>
+          </figure>
+
+          <figure class="gallery-item">
+            <button
+              class="gallery-open"
+              type="button"
+              data-caption="Depolama ve lojistik"
+              aria-label="Fotoğrafı büyüt: Depolama ve lojistik"
+            >
+              <span class="gallery-img"><img src="assets/fabrika-depo-3.jpg" alt="Depolama ve lojistik alanı" loading="lazy" decoding="async" width="768" height="844" /></span>
+            </button>
+            <figcaption><span>06</span> Depolama ve lojistik</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="contact" id="iletisim">
+        <div class="container">
+          <p class="label label--light reveal"><span>04</span> İletişim</p>
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <h2 class="reveal">Yeni bir iş<br /><em>birlikteliğine hazırız.</em></h2>
+              <p class="reveal" style="--d: 0.08s">
+                Ürünlerimiz ve toptan üretim seçeneklerimiz hakkında bilgi almak için bize ulaşın. Talebinizi
+                paylaşın, size en uygun üretim planıyla dönüş yapalım.
+              </p>
+            </div>
+
+            <div class="contact-panel reveal" style="--d: 0.12s">
+              <a
+                class="btn btn--light contact-cta"
+                href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20%C3%BCr%C3%BCnleri%20ve%20toptan%20%C3%BCretim%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp’tan Yazın
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+              </a>
+
+              <ul class="contact-list">
+                <li>
+                  <span>Telefon</span>
+                  <a href="tel:+905072350446">+90 507 235 04 46</a>
+                </li>
+                <li>
+                  <span>WhatsApp</span>
+                  <a
+                    href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Hızlı iletişim ↗</a
+                  >
+                </li>
+                <li>
+                  <span>Instagram</span>
+                  <a
+                    href="https://www.instagram.com/p/CnkCyjDomcH/?img_index=6&fqnt=MTJvcjEybHJvMjVpNA=="
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    >Instagram sayfamız ↗</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </section>
     </main>
 
-    <footer class="footer"><div class="footer-brand"><span class="brand-mark">KT</span><span><strong>KEREM</strong><small>TEKSTİL</small></span></div><div class="footer-contact"><a href="tel:+905072350446">+90 507 235 04 46</a><a href="https://www.instagram.com/p/CnkCyjDomcH/?img_index=6&fqnt=MTJvcjEybHJvMjVpNA==" target="_blank" rel="noreferrer">Instagram’da bizi takip edin ↗</a></div><p>© 2026 Kerem Tekstil. Tüm hakları saklıdır.</p></footer>
-    <a class="whatsapp-float" href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noreferrer" aria-label="WhatsApp ile iletişim">⌕ <span>WhatsApp</span></a>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand brand--light" href="#top">
+          <span class="brand-mark" aria-hidden="true">KT</span>
+          <span class="brand-word"><strong>Kerem</strong><span>Tekstil</span></span>
+        </a>
+
+        <nav class="footer-nav" aria-label="Alt navigasyon">
+          <a href="#kurumsal">Kurumsal</a>
+          <a href="#uretim">Üretim</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#iletisim">İletişim</a>
+        </nav>
+
+        <p class="footer-copy">© 2026 Kerem Tekstil. Tüm hakları saklıdır.</p>
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/905072350446?text=Merhaba%2C%20Kerem%20Tekstil%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="WhatsApp ile iletişime geçin"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.55 0-3.07-.42-4.39-1.2l-.31-.18-3.26.86.87-3.18-.2-.33a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.54-3.69 8.23-8.23 8.23Z" />
+        <path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.19-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.13-.27-.2-.57-.35Z" />
+      </svg>
+      <span class="wa-text">WhatsApp</span>
+    </a>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Fotoğraf görüntüleyici">
+      <div class="lightbox-inner">
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+        </button>
+        <img id="lightboxImg" alt="" />
+        <div class="lightbox-bar">
+          <p id="lightboxCaption"></p>
+          <div class="lightbox-nav">
+            <button class="gallery-button gallery-button--light" id="lightboxPrev" type="button" aria-label="Önceki fotoğraf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+            </button>
+            <button class="gallery-button gallery-button--light" id="lightboxNext" type="button" aria-label="Sonraki fotoğraf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
     <script src="script.js"></script>
   </body>
 </html>
